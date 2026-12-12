@@ -1,0 +1,10 @@
+digraph C {
+graph [rankdir=TB, bgcolor="white", pad=0.2, nodesep=0.45, ranksep=0.45];
+node [shape=record, style="filled", fontname="Times New Roman", fontsize=10, color="#2F5597", fillcolor="#F7FBFF"];
+edge [fontname="Times New Roman", fontsize=9, color="#555555"];
+a [label="{OrderCalculator\nвсе члены статические|+ MAX_QUANTITY int = 10000\l+ MAX_PRICE double = 5000000.0\l+ MAX_DISCOUNT int = 30\l- VAT_RATE double = 25.0\l|+ calculateBase(int,double) double\l+ applyDiscount(double,double) double\l+ calculateVat(double,double) double\l+ isValid(int,double,double) boolean\l+ findError(int,double,double) String\l+ calculate(String) String\l+ main(String[])\l- withVat(double) double\l- splitLine(String) String[]\l- parseQuantity(String) int\l- parsePrice(String,String) double\l- money(double) String\l}", fillcolor="#F7FBFF", color="#2F5597"];
+s [label="{SelfCheck||+ main(String[])\l}", fillcolor="#F7FBFF", color="#2F5597"];
+o [label="{OwnChecks||+ main(String[])\l- run(String,String[][]) int\l}", fillcolor="#F7FBFF", color="#2F5597"];
+s -> a [label="проверяет",style=dashed,arrowhead=open];
+o -> a [label="проверяет",style=dashed,arrowhead=open];
+}

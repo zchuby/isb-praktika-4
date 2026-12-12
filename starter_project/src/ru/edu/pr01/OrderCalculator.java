@@ -7,8 +7,8 @@ public class OrderCalculator {
     public static final int MAX_QUANTITY = 10_000;
     public static final double MAX_PRICE = 5_000_000.0;
     public static final int MAX_DISCOUNT = 30;
-    // ставка НДС в процентах
-    private static final double VAT_RATE = 20.0;
+    // вариант 4: ставка НДС 25 %
+    private static final double VAT_RATE = 25.0;
 
     public static double calculateBase(int quantity, double price) {
         return quantity * price;

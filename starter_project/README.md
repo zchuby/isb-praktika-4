@@ -11,3 +11,26 @@ mkdir -p out
 javac -encoding UTF-8 -d out $(find src -name "*.java")
 java -cp out ru.edu.pr01.SelfCheck
 ```
+
+## Что сделано
+
+- Расчёт разнесён по методам: calculateBase, applyDiscount, calculateVat; в main формулы нет.
+- Проверка диапазонов вынесена в findError и isValid; при ошибке печатается причина, расчёт не выполняется.
+- Суммы выводятся в рублях с двумя знаками после запятой.
+- Вариант 4: ставка НДС 25%, константа VAT_RATE.
+- Добавлен класс OwnChecks: открытый набор sample.csv и свои граничные проверки.
+- Обновлённые диаграммы лежат рядом с папкой проекта: activity.png и class.png.
+
+Свои проверки
+
+```bash
+java -cp out ru.edu.pr01.OwnChecks
+```
+
+Расчёт по своему заказу
+
+```bash
+java -cp out ru.edu.pr01.OrderCalculator
+```
+
+Про решения в коде написано в DECISIONS.md, вывод проверок — в CHECKS.md.

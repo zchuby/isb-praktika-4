@@ -5,3 +5,4 @@ for /r src %%f in (*.java) do echo %%f>>sources.txt
 javac -encoding UTF-8 -d out @sources.txt
 del sources.txt
 java -cp out ru.edu.pr01.SelfCheck
+java -cp out ru.edu.pr01.OwnChecks
